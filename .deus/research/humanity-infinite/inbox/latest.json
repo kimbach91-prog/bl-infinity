@@ -2,14 +2,14 @@
   "schema": "HUYENCO_HUMANITY_INFINITE_EVIDENCE_PACKET/v1",
   "agent_id": "BL-HC-01",
   "project": "HUMANITY-INFINITE/BODY-ASCENSION",
-  "generated_at_utc": "2026-11-28T12:22:43.831483+00:00",
+  "generated_at_utc": "2026-11-29T00:41:09.839868+00:00",
   "query_set": ".deus/research/humanity-infinite/collector/queries.json",
   "sources": [
     "Europe PMC",
     "ClinicalTrials.gov"
   ],
   "record_count": 91,
-  "digest_sha256": "b6b0623398df5e8f06cb9777732ccaf6be24a469699237ef08c1bd05064cfa75",
+  "digest_sha256": "3e71529c0cb607684de2ba6054c199aa98522c59685774dc25cbb9d0a5f55251",
   "errors": [],
   "records": [
     {
@@ -785,15 +785,15 @@
     {
       "track_id": "BA-P1-03",
       "source": "Europe PMC",
-      "source_id": "39155713",
-      "title": "Aligned bodies, united hearts: embodied emotional dynamics of an Islamic ritual.",
-      "author": "Saraei M, Paxton A, Xygalatas D.",
-      "journal": "Philos Trans R Soc Lond B Biol Sci",
-      "pub_year": "2024",
-      "doi": "10.1098/rstb.2023.0162",
-      "cited_by_count": 5,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/39155713"
+      "source_id": "40469950",
+      "title": "Connectedness: The Updated and Expanded Pillar of Lifestyle Psychiatry and Lifestyle Medicine.",
+      "author": "Merlo G, Snellman L, Sugden SG.",
+      "journal": "Am J Lifestyle Med",
+      "pub_year": "2025",
+      "doi": "10.1177/15598276251345455",
+      "cited_by_count": 20,
+      "is_open_access": "N",
+      "url": "https://europepmc.org/article/MED/40469950"
     },
     {
       "track_id": "BA-P1-03",
