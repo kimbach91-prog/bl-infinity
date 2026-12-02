@@ -1,11 +1,22 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-02T06:37:12.631192+00:00
-- Records: 75
-- Digest: `96f368241aa0fdc2e7b57c9671b01ea4e89a558e7f3087888d8dce6d11757220`
+- Generated: 2026-12-02T12:32:48.384217+00:00
+- Records: 91
+- Digest: `3e71529c0cb607684de2ba6054c199aa98522c59685774dc25cbb9d0a5f55251`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
+
+## BA-P0-01
+
+- [Europe PMC] The A52 Breath Method: A Narrative Review of Breathwork for Mental Health and Stress Resilience. — 40792649
+- [Europe PMC] Regulation as modulation: autonomic flexibility as a physiological buffer in bipolar II disorder - a perspective on somatic regulation and mood stability. — 41480343
+- [Europe PMC] Examining the Effectiveness of Breathwork to Improve Resilience and Psychological Wellbeing While Reducing Anxiety, Depression, Stress, and Insomnia in Paramedicine Students: A Single-Blind Randomised Controlled Trial. — 41787752
+- [Europe PMC] Neurophysiological mechanisms of breathing-based well-being practices: a narrative review for clinical application. — 42487760
+- [Europe PMC] Effects of a brief resonance frequency breathing intervention on heart rate variability and perceived stress in postgraduate students: a pilot and feasibility study. — 42908962
+- [Europe PMC] Effects of Short-Term Breathwork on Respiration and Cognitive Performance in a Discrimination Task. — 42983971
+- [Europe PMC] Learning proximal cyclic sighing buffers anxiety across learning moments and boredom across days. — 43020829
+- [Europe PMC] Box Breathing for Stress Regulation, Attention, and Performance: A Narrative Review. — 43075207
 
 ## BA-P0-02
 
@@ -95,6 +106,17 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Tennis Participation Across the Lifespan: Functional and Health-Related Evidence Relevant to Healthy Aging. — 43081383
 - [Europe PMC] Extending Healthspan Through Lifestyle: Nutrition, Physical Activity, Sleep, and Other Modifiable Behaviors-A Narrative Review. — 43092931
 
+## BA-P2-01
+
+- [Europe PMC] Biofield Therapies: Guidelines for Reporting Clinical Trials. — 38300148
+- [Europe PMC] Biofield Therapies: Guidelines for Reporting Clinical Trials. — 38304734
+- [Europe PMC] Amelioration of Adults' Mental Health Conditions and Symptoms Through Spiritual Energy Therapy: Randomized Controlled Trial. — 40931401
+- [Europe PMC] Experiences with Qi and changes in post-acute sequelae of COVID-19 (PASC) symptoms with qigong: a qualitative analysis of participants' experiences in a pilot clinical trial. — 41316170
+- [Europe PMC] The Application of Reiki Therapy on Stress, Anxiety, and Well-Being in Health care Workers During the COVID-19 Pandemic: An Integrative Review. — 41433417
+- [Europe PMC] Exploring the mechanisms of biofield therapy through joint electrophysiological recordings in humans and mice. — 42305856
+- [Europe PMC] Touch-based interventions, biofield therapies, and hypnosis for pain management: a scoping review of complementary approaches in physiotherapy. — 42625788
+- [Europe PMC] Enhancing self-efficacy in nursing internship students through Reiki practices: A randomized controlled trial. — 42626333
+
 ## BA-P2-02
 
 - [Europe PMC] Mapping EEG Metrics to Human Affective and Cognitive Models: An Interdisciplinary Scoping Review from a Cognitive Neuroscience Perspective. — 41294401
@@ -108,5 +130,4 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 
 ## Collector errors
 
-- BA-P0-01 / Europe PMC: TimeoutError: The read operation timed out
-- BA-P2-01 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P1-01 / Europe PMC: TimeoutError: The read operation timed out
