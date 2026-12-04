@@ -2,14 +2,14 @@
   "schema": "HUYENCO_HUMANITY_INFINITE_EVIDENCE_PACKET/v1",
   "agent_id": "BL-HC-01",
   "project": "HUMANITY-INFINITE/BODY-ASCENSION",
-  "generated_at_utc": "2026-12-03T18:27:20.458279+00:00",
+  "generated_at_utc": "2026-12-04T01:05:17.091767+00:00",
   "query_set": ".deus/research/humanity-infinite/collector/queries.json",
   "sources": [
     "Europe PMC",
     "ClinicalTrials.gov"
   ],
   "record_count": 91,
-  "digest_sha256": "a1ddc776bb0b11722b24d3b11bab96b31a9d3027c4af7124b9393f2ada870a2a",
+  "digest_sha256": "f1ac9e1099faba2bb6e0b6804e0084780870260e1a92e3264bb0cdb2f64219b0",
   "errors": [],
   "records": [
     {
@@ -290,15 +290,15 @@
     {
       "track_id": "BA-P0-03",
       "source": "Europe PMC",
-      "source_id": "42925739",
-      "title": "How School-Based Interventions Shape the Developing Brain during 3-12 Years: A Systematic Review and Exploratory Meta-analysis.",
-      "author": "Li J, Huang R, Li H.",
-      "journal": "Dev Cogn Neurosci",
+      "source_id": "43048999",
+      "title": "Non-pharmacological interventions for ADHD in children and adolescents from low- and middle-income countries: A scoping review: Interventions non pharmacologiques chez les enfants et les adolescents atteints de TDAH dans les pays à revenu faible ou intermédiaire: un examen de la portée.",
+      "author": "Gjomema D, Ravindran N, Paric A, Lam RW, Ravindran AV.",
+      "journal": "Can J Psychiatry",
       "pub_year": "2026",
-      "doi": "10.1016/j.dcn.2026.101831",
+      "doi": "10.1177/07067437261503698",
       "cited_by_count": 0,
       "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42925739"
+      "url": "https://europepmc.org/article/MED/43048999"
     },
     {
       "track_id": "BA-P0-03",
@@ -589,19 +589,6 @@
     {
       "track_id": "BA-P0-06",
       "source": "Europe PMC",
-      "source_id": "42991639",
-      "title": "Structured effects of exercise on circulating brain-derived neurotrophic factor (BDNF) in postmenopausal women: a meta-analysis.",
-      "author": "Zhou Y, Chai J, Wang J, Wang J.",
-      "journal": "Front Physiol",
-      "pub_year": "2026",
-      "doi": "10.3389/fphys.2026.1953636",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42991639"
-    },
-    {
-      "track_id": "BA-P0-06",
-      "source": "Europe PMC",
       "source_id": "42999924",
       "title": "Peripheral Brain-Derived Neurotrophic Factor Changes and Clinical Response to Electroconvulsive Therapy and Repetitive Transcranial Magnetic Stimulation in Major Depressive Disorder: A Systematic Review.",
       "author": "Galindo CD, Jemar G, Osorio IC, Lopez A, Uribe Zapata M, Gonzalez Perez L, Villamil Montejo SD, Carvajal Angarita LA.",
@@ -663,6 +650,19 @@
       "cited_by_count": 0,
       "is_open_access": "Y",
       "url": "https://europepmc.org/article/MED/43115955"
+    },
+    {
+      "track_id": "BA-P0-06",
+      "source": "Europe PMC",
+      "source_id": "43122306",
+      "title": "Neurobiology of Intelligence: Emotional, Social, and Spiritual Dimensions in the Light of Neuroplasticity.",
+      "author": "Nistor A, Fotakopoulos G, Kavouridis VK, Vasilopoulou MA, Foroglou N.",
+      "journal": "Cureus",
+      "pub_year": "2026",
+      "doi": "10.7759/cureus.118950",
+      "cited_by_count": 0,
+      "is_open_access": "Y",
+      "url": "https://europepmc.org/article/MED/43122306"
     },
     {
       "track_id": "BA-P1-02",
@@ -785,15 +785,15 @@
     {
       "track_id": "BA-P1-03",
       "source": "Europe PMC",
-      "source_id": "39155713",
-      "title": "Aligned bodies, united hearts: embodied emotional dynamics of an Islamic ritual.",
-      "author": "Saraei M, Paxton A, Xygalatas D.",
-      "journal": "Philos Trans R Soc Lond B Biol Sci",
-      "pub_year": "2024",
-      "doi": "10.1098/rstb.2023.0162",
-      "cited_by_count": 6,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/39155713"
+      "source_id": "40469950",
+      "title": "Connectedness: The Updated and Expanded Pillar of Lifestyle Psychiatry and Lifestyle Medicine.",
+      "author": "Merlo G, Snellman L, Sugden SG.",
+      "journal": "Am J Lifestyle Med",
+      "pub_year": "2025",
+      "doi": "10.1177/15598276251345455",
+      "cited_by_count": 20,
+      "is_open_access": "N",
+      "url": "https://europepmc.org/article/MED/40469950"
     },
     {
       "track_id": "BA-P1-03",
@@ -1149,19 +1149,6 @@
     {
       "track_id": "BA-P2-02",
       "source": "Europe PMC",
-      "source_id": "42366021",
-      "title": "ePoster.",
-      "author": null,
-      "journal": "Eur J Neurol",
-      "pub_year": "2026",
-      "doi": "10.1111/ene.70629",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42366021"
-    },
-    {
-      "track_id": "BA-P2-02",
-      "source": "Europe PMC",
       "source_id": "42857169",
       "title": "Dual-point sensory anchoring: emergent attentional coherence through embodied coupling.",
       "author": "Hou PF.",
@@ -1193,6 +1180,19 @@
       "author": null,
       "journal": "Indian J Psychiatry",
       "pub_year": "2026",
+      "doi": null,
+      "cited_by_count": 0,
+      "is_open_access": "Y",
+      "url": null
+    },
+    {
+      "track_id": "BA-P2-02",
+      "source": "Europe PMC",
+      "source_id": "PMC13823481",
+      "title": "Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness",
+      "author": "Soo C, van Golen C.",
+      "journal": "Front Behav Neurosci",
+      "pub_year": null,
       "doi": null,
       "cited_by_count": 0,
       "is_open_access": "Y",

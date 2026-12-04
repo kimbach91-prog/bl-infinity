@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-03T18:27:20.458279+00:00
+- Generated: 2026-12-04T01:05:17.091767+00:00
 - Records: 91
-- Digest: `a1ddc776bb0b11722b24d3b11bab96b31a9d3027c4af7124b9393f2ada870a2a`
+- Digest: `f1ac9e1099faba2bb6e0b6804e0084780870260e1a92e3264bb0cdb2f64219b0`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -35,7 +35,7 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Efficacy of mindfulness-based interventions for children and adolescents with attention deficit hyperactivity disorder: a systematic review and meta-analysis. — 42819275
 - [Europe PMC] Interventions for developing selective and sustained attention in adolescent athletes: a scoping review. — 42834935
 - [Europe PMC] Non-pharmacological executive function interventions for children and adolescents with neurodevelopmental disorders: a systematic review and network meta-analysis. — 42857135
-- [Europe PMC] How School-Based Interventions Shape the Developing Brain during 3-12 Years: A Systematic Review and Exploratory Meta-analysis. — 42925739
+- [Europe PMC] Non-pharmacological interventions for ADHD in children and adolescents from low- and middle-income countries: A scoping review: Interventions non pharmacologiques chez les enfants et les adolescents atteints de TDAH dans les pays à revenu faible ou intermédiaire: un examen de la portée. — 43048999
 - [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
 - [Europe PMC] For whom does a brief mindfulness induction work? An exploration of the moderating role of individual differences in the effect of mindfulness induction on executive functioning and mind-wandering. — 43087076
 - [Europe PMC] Effects of Cognitive Behavioral Interventions on Core Symptom Dimensions of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. — 43088318
@@ -66,12 +66,12 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 
 - [Europe PMC] Music and Exercise in Concert: Uncovering Synergistic Mechanisms for Enhancing Brain Health and Cognitive Resilience-A Narrative Review. — 42670179
 - [Europe PMC] Effects of exercise on cognitive function in older adults: a systematic review and meta-analysis of the mediating role of sleep. — 42865364
-- [Europe PMC] Structured effects of exercise on circulating brain-derived neurotrophic factor (BDNF) in postmenopausal women: a meta-analysis. — 42991639
 - [Europe PMC] Peripheral Brain-Derived Neurotrophic Factor Changes and Clinical Response to Electroconvulsive Therapy and Repetitive Transcranial Magnetic Stimulation in Major Depressive Disorder: A Systematic Review. — 42999924
 - [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
 - [Europe PMC] Dance-based exercise for healthy brain aging in older adults: integrating neuroplasticity, cognitive reserve, physical fitness, social engagement, and mental well-being. — 43065970
 - [Europe PMC] Exercise in Multiple Sclerosis: Mechanisms, Clinical Benefits, Potential Disease-Modifying Effects, and Practical Recommendations. — 43091696
 - [Europe PMC] Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function. — 43115955
+- [Europe PMC] Neurobiology of Intelligence: Emotional, Social, and Spiritual Dimensions in the Light of Neuroplasticity. — 43122306
 
 ## BA-P1-02
 
@@ -86,7 +86,7 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 
 ## BA-P1-03
 
-- [Europe PMC] Aligned bodies, united hearts: embodied emotional dynamics of an Islamic ritual. — 39155713
+- [Europe PMC] Connectedness: The Updated and Expanded Pillar of Lifestyle Psychiatry and Lifestyle Medicine. — 40469950
 - [Europe PMC] Comparing the biopsychosocial impact of group singing and yoga activities in older adults living with Parkinson's disease. — 40695844
 - [Europe PMC] Shared breath of joy enhances empathy through breathing synchronization. — 41491824
 - [Europe PMC] A Preschool Rhythm and Movement Intervention: RCT Evidence for Improved Social and Behavioral Development. — 41595041
@@ -123,8 +123,8 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Neural Efficiency and Sensorimotor Adaptations in Swimming Athletes: A Systematic Review of Neuroimaging and Cognitive-Behavioral Evidence for Performance and Wellbeing. — 41594837
 - [Europe PMC] A scoping review of music-based digital therapeutics for stress, anxiety, and depression. — 41907803
 - [Europe PMC] Energy constraint on human health. — 42025458
-- [Europe PMC] ePoster. — 42366021
 - [Europe PMC] Dual-point sensory anchoring: emergent attentional coherence through embodied coupling. — 42857169
 - [Europe PMC] Research Progress on Peripheral Physiological Responses and Central Neural Activity Characteristics of Competitive Anxiety. — 43087487
 - [Europe PMC] ABSTRACTS FOR SYMPOSIA — PMC12945368
+- [Europe PMC] Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness — PMC13823481
 
