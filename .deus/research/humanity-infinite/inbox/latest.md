@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-09T00:37:47.266099+00:00
-- Records: 91
-- Digest: `da2f4b8ed13729099cab0efa9b6f4e6544e62870c73e6692c81ba55d1984c9e8`
+- Generated: 2026-12-09T12:29:41.808722+00:00
+- Records: 59
+- Digest: `5651456990f86575660cccdd6a48e7b70157d59293eaf9c92fc7fcf0cb885384`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -21,13 +21,6 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 ## BA-P0-02
 
 - [ClinicalTrials.gov] Meditation Based Lifestyle Modification in Depression — NCT03652220
-- [Europe PMC] The Impact of Vipassana Meditation on Health and Well-Being: A Systematic Review of Current Evidence. — 41158896
-- [Europe PMC] Outdoor nature-based activities for mental vitality and cognitive empowerment in older adults: a randomized controlled trial protocol. — 41896920
-- [Europe PMC] Transcendental Meditation as a Modulator of Cognitive and Psychological Well-Being. — 41978849
-- [Europe PMC] How yoga shapes the brain: a systematic review. — 42051560
-- [Europe PMC] Therapeutic Evaluation of Mind Sound Resonance Technique (A Guided Yogic Meditative Technique) on Human Psychophysiology - A Narrative Review. — 42553883
-- [Europe PMC] Synthesising evidence from decades of meditation-based research across populations, interventions, comparisons and outcomes: protocol for a meta-analytic database of randomised controlled trials via the MetaCIH Collaborative. — 42613121
-- [Europe PMC] The Neuroscience of Religious and Spiritual Practices: A Systematic Review of Neurotheological Evidence. — 42670176
 
 ## BA-P0-03
 
@@ -95,36 +88,9 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Synchrony and Reciprocity in Rhythmic Interaction. — 42325126
 - [Europe PMC] Critical Review on the Development and Evolution of Beat Perception. — 42720138
 
-## BA-P1-04
+## Collector errors
 
-- [Europe PMC] PROMETHEUS clinical trial protocol: tailoring healthy ageing with lifestyle and nutraceuticals. — 42393428
-- [Europe PMC] Beyond Diabetes: Continuous Glucose Monitoring as a Candidate Precision Tool for Cardiovascular Prevention and Healthy Longevity-A Hypothesis-Generating Narrative Review. — 42654410
-- [Europe PMC] Behavior Change and Compliance Outcomes of a Novel Web-Based Health Behavior Tool Integrated Into Certified Exercise Practitioner Services: Twelve-Week, Two-Arm, Randomized Pre-Post Trial. — 42815033
-- [Europe PMC] The Vicious Cycle of Sleep Disruption and Inflammaging: Mechanisms, Consequences, and Therapeutic Opportunities. — 42982749
-- [Europe PMC] Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity. — 43034819
-- [Europe PMC] Skin Longevity Medicine: A Hierarchical Framework for Personalized Skin Health and Aging Intervention. — 43036749
-- [Europe PMC] Tennis Participation Across the Lifespan: Functional and Health-Related Evidence Relevant to Healthy Aging. — 43081383
-- [Europe PMC] Extending Healthspan Through Lifestyle: Nutrition, Physical Activity, Sleep, and Other Modifiable Behaviors-A Narrative Review. — 43092931
-
-## BA-P2-01
-
-- [Europe PMC] Biofield Therapies: Guidelines for Reporting Clinical Trials. — 38300148
-- [Europe PMC] Biofield Therapies: Guidelines for Reporting Clinical Trials. — 38304734
-- [Europe PMC] Amelioration of Adults' Mental Health Conditions and Symptoms Through Spiritual Energy Therapy: Randomized Controlled Trial. — 40931401
-- [Europe PMC] Experiences with Qi and changes in post-acute sequelae of COVID-19 (PASC) symptoms with qigong: a qualitative analysis of participants' experiences in a pilot clinical trial. — 41316170
-- [Europe PMC] The Application of Reiki Therapy on Stress, Anxiety, and Well-Being in Health care Workers During the COVID-19 Pandemic: An Integrative Review. — 41433417
-- [Europe PMC] Exploring the mechanisms of biofield therapy through joint electrophysiological recordings in humans and mice. — 42305856
-- [Europe PMC] Touch-based interventions, biofield therapies, and hypnosis for pain management: a scoping review of complementary approaches in physiotherapy. — 42625788
-- [Europe PMC] Enhancing self-efficacy in nursing internship students through Reiki practices: A randomized controlled trial. — 42626333
-
-## BA-P2-02
-
-- [Europe PMC] Mapping EEG Metrics to Human Affective and Cognitive Models: An Interdisciplinary Scoping Review from a Cognitive Neuroscience Perspective. — 41294401
-- [Europe PMC] Neural Efficiency and Sensorimotor Adaptations in Swimming Athletes: A Systematic Review of Neuroimaging and Cognitive-Behavioral Evidence for Performance and Wellbeing. — 41594837
-- [Europe PMC] A scoping review of music-based digital therapeutics for stress, anxiety, and depression. — 41907803
-- [Europe PMC] Energy constraint on human health. — 42025458
-- [Europe PMC] Dual-point sensory anchoring: emergent attentional coherence through embodied coupling. — 42857169
-- [Europe PMC] Research Progress on Peripheral Physiological Responses and Central Neural Activity Characteristics of Competitive Anxiety. — 43087487
-- [Europe PMC] ABSTRACTS FOR SYMPOSIA — PMC12945368
-- [Europe PMC] Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness — PMC13823481
-
+- BA-P0-02 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P1-04 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P2-01 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P2-02 / Europe PMC: TimeoutError: The read operation timed out
