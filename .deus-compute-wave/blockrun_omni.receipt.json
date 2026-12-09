@@ -2,12 +2,12 @@
   "provider": "BLOCKRUN_OMNI",
   "endpoint": "https://blockrun.ai/api/v1/chat/completions",
   "requested_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-  "http_status": 200,
-  "latency_ms": 1610,
-  "exact_contract": true,
-  "response_digest": "d9df8d807790d764e46afc2b276103ba6a968c165acabe5dfc51ec8221fcb0fe",
+  "http_status": 429,
+  "latency_ms": -746,
+  "exact_contract": false,
+  "response_digest": "caa20673a7ea458b04d079ad6e4959ac0b177739ca7e063e6ca11f72de71ec47",
   "auth_mode": "NO_AUTH_HEADER",
-  "provider_execution": true,
+  "provider_execution": false,
   "canonical_write": false,
   "settlement": false
 }
