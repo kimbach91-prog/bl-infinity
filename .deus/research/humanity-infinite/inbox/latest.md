@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-08T18:22:43.537975+00:00
-- Records: 51
-- Digest: `7e905f3cfb10ebb414b81e91ba20b39ea79c4a8f682e483807a031e82573fd14`
+- Generated: 2026-12-09T00:37:47.266099+00:00
+- Records: 91
+- Digest: `da2f4b8ed13729099cab0efa9b6f4e6544e62870c73e6692c81ba55d1984c9e8`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -21,10 +21,24 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 ## BA-P0-02
 
 - [ClinicalTrials.gov] Meditation Based Lifestyle Modification in Depression — NCT03652220
+- [Europe PMC] The Impact of Vipassana Meditation on Health and Well-Being: A Systematic Review of Current Evidence. — 41158896
+- [Europe PMC] Outdoor nature-based activities for mental vitality and cognitive empowerment in older adults: a randomized controlled trial protocol. — 41896920
+- [Europe PMC] Transcendental Meditation as a Modulator of Cognitive and Psychological Well-Being. — 41978849
+- [Europe PMC] How yoga shapes the brain: a systematic review. — 42051560
+- [Europe PMC] Therapeutic Evaluation of Mind Sound Resonance Technique (A Guided Yogic Meditative Technique) on Human Psychophysiology - A Narrative Review. — 42553883
+- [Europe PMC] Synthesising evidence from decades of meditation-based research across populations, interventions, comparisons and outcomes: protocol for a meta-analytic database of randomised controlled trials via the MetaCIH Collaborative. — 42613121
+- [Europe PMC] The Neuroscience of Religious and Spiritual Practices: A Systematic Review of Neurotheological Evidence. — 42670176
 
 ## BA-P0-03
 
 - [ClinicalTrials.gov] INSIGHT, A Comprehensive, Multidisciplinary Brain Training System — NCT02780739
+- [Europe PMC] Efficacy of mindfulness-based interventions for children and adolescents with attention deficit hyperactivity disorder: a systematic review and meta-analysis. — 42819275
+- [Europe PMC] Interventions for developing selective and sustained attention in adolescent athletes: a scoping review. — 42834935
+- [Europe PMC] Non-pharmacological executive function interventions for children and adolescents with neurodevelopmental disorders: a systematic review and network meta-analysis. — 42857135
+- [Europe PMC] Non-pharmacological interventions for ADHD in children and adolescents from low- and middle-income countries: A scoping review: Interventions non pharmacologiques chez les enfants et les adolescents atteints de TDAH dans les pays à revenu faible ou intermédiaire: un examen de la portée. — 43048999
+- [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
+- [Europe PMC] For whom does a brief mindfulness induction work? An exploration of the moderating role of individual differences in the effect of mindfulness induction on executive functioning and mind-wandering. — 43087076
+- [Europe PMC] Effects of Cognitive Behavioral Interventions on Core Symptom Dimensions of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. — 43088318
 
 ## BA-P0-04
 
@@ -36,6 +50,17 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Effects of Health Qigong on quality of life, physical function, and mental health in older adults: a systematic review and meta-analysis of randomized controlled trials. — 42698455
 - [Europe PMC] Exercise, Sleep, and Cognitive Performance in Older Adults: A Structured Review of Mechanisms and Clinical Implications. — 42783405
 - [Europe PMC] The Science of Tai Chi and Qigong as Whole Person Health, April 30-May 1, 2026, Harvard Medical School, Boston, MA — PMC13294534
+
+## BA-P0-05
+
+- [Europe PMC] Editorial: Exploring the interplay of interoception in emotion, cognition, and mental health. — 40979528
+- [Europe PMC] The bodily self in fibromyalgia: A systematic review and meta-analysis of body image, body representation, and interoceptive dysfunction. — 42389825
+- [Europe PMC] The body before the dance somatic codification, elemental self-regulation, and contemplative recognition in the Naṭarāja tradition. — 42620348
+- [Europe PMC] The Mind From Within: Visceral Roots of Human Cognition. — 42658654
+- [Europe PMC] Placebo Analgesia Does Not Generalize From Pain to Interoceptive Abilities: A Preregistered Exploratory Study. — 42667300
+- [Europe PMC] Preparing the body for psilocybin therapy: receptive and generative interoception in cancer patients. — 42922907
+- [Europe PMC] Making sense of sensation: a framework of interoceptive attribution and appraisal with clinical applications. — 43007828
+- [Europe PMC] A Practical Guide to Understanding Interoception and Translating Knowledge into Practice. — 43089670
 
 ## BA-P0-06
 
@@ -59,6 +84,28 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] An exploratory study of breathwork-induced altered states of consciousness in experienced practitioners: the airways to alteration (A2A) trial. — 42359292
 - [Europe PMC] Ayurveda Treatments for Insomnia: A Narrative Review. — 42739755
 
+## BA-P1-03
+
+- [Europe PMC] Aligned bodies, united hearts: embodied emotional dynamics of an Islamic ritual. — 39155713
+- [Europe PMC] Comparing the biopsychosocial impact of group singing and yoga activities in older adults living with Parkinson's disease. — 40695844
+- [Europe PMC] Shared breath of joy enhances empathy through breathing synchronization. — 41491824
+- [Europe PMC] A Preschool Rhythm and Movement Intervention: RCT Evidence for Improved Social and Behavioral Development. — 41595041
+- [Europe PMC] Staging the stands: the ritual choreography of sports fandom and collective emotion regulation. — 42137408
+- [Europe PMC] Humming and Homeostasis: Insights from Infants, Mothers, Mantras and Caregiving. — 42193684
+- [Europe PMC] Synchrony and Reciprocity in Rhythmic Interaction. — 42325126
+- [Europe PMC] Critical Review on the Development and Evolution of Beat Perception. — 42720138
+
+## BA-P1-04
+
+- [Europe PMC] PROMETHEUS clinical trial protocol: tailoring healthy ageing with lifestyle and nutraceuticals. — 42393428
+- [Europe PMC] Beyond Diabetes: Continuous Glucose Monitoring as a Candidate Precision Tool for Cardiovascular Prevention and Healthy Longevity-A Hypothesis-Generating Narrative Review. — 42654410
+- [Europe PMC] Behavior Change and Compliance Outcomes of a Novel Web-Based Health Behavior Tool Integrated Into Certified Exercise Practitioner Services: Twelve-Week, Two-Arm, Randomized Pre-Post Trial. — 42815033
+- [Europe PMC] The Vicious Cycle of Sleep Disruption and Inflammaging: Mechanisms, Consequences, and Therapeutic Opportunities. — 42982749
+- [Europe PMC] Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity. — 43034819
+- [Europe PMC] Skin Longevity Medicine: A Hierarchical Framework for Personalized Skin Health and Aging Intervention. — 43036749
+- [Europe PMC] Tennis Participation Across the Lifespan: Functional and Health-Related Evidence Relevant to Healthy Aging. — 43081383
+- [Europe PMC] Extending Healthspan Through Lifestyle: Nutrition, Physical Activity, Sleep, and Other Modifiable Behaviors-A Narrative Review. — 43092931
+
 ## BA-P2-01
 
 - [Europe PMC] Biofield Therapies: Guidelines for Reporting Clinical Trials. — 38300148
@@ -81,10 +128,3 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] ABSTRACTS FOR SYMPOSIA — PMC12945368
 - [Europe PMC] Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness — PMC13823481
 
-## Collector errors
-
-- BA-P0-02 / Europe PMC: TimeoutError: The read operation timed out
-- BA-P0-03 / Europe PMC: TimeoutError: The read operation timed out
-- BA-P0-05 / Europe PMC: TimeoutError: The read operation timed out
-- BA-P1-03 / Europe PMC: TimeoutError: The read operation timed out
-- BA-P1-04 / Europe PMC: TimeoutError: The read operation timed out
