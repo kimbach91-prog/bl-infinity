@@ -2,7 +2,7 @@
   "provider": "AKASH_NETWORK_DATA",
   "http_status": 200,
   "provider_records": 1897,
-  "digest": "09d7fd6212945521f0234b0f4693bf1458c16904d27422a249a595835dd770cf",
+  "digest": "68508a79b4cf7ff02c1b039b7f86bc01be1a35b7dcc72ba9cd29b00db769e04d",
   "auth_mode": "NONE",
   "workload_execution": false,
   "canonical_write": false,
