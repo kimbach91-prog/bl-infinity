@@ -1,22 +1,11 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-11T12:28:35.638849+00:00
-- Records: 91
-- Digest: `019227450f443de3bc527ae89d8ad51d027dc7dd0a14ec8ca12ddc3ea12e8473`
+- Generated: 2026-12-12T00:43:35.693142+00:00
+- Records: 67
+- Digest: `3954ef54e11558e891d1aa160d70a547960f99d0c4a78a39f62ad366df2007f0`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
-
-## BA-P0-01
-
-- [Europe PMC] The A52 Breath Method: A Narrative Review of Breathwork for Mental Health and Stress Resilience. — 40792649
-- [Europe PMC] Regulation as modulation: autonomic flexibility as a physiological buffer in bipolar II disorder - a perspective on somatic regulation and mood stability. — 41480343
-- [Europe PMC] Examining the Effectiveness of Breathwork to Improve Resilience and Psychological Wellbeing While Reducing Anxiety, Depression, Stress, and Insomnia in Paramedicine Students: A Single-Blind Randomised Controlled Trial. — 41787752
-- [Europe PMC] Neurophysiological mechanisms of breathing-based well-being practices: a narrative review for clinical application. — 42487760
-- [Europe PMC] Effects of a brief resonance frequency breathing intervention on heart rate variability and perceived stress in postgraduate students: a pilot and feasibility study. — 42908962
-- [Europe PMC] Effects of Short-Term Breathwork on Respiration and Cognitive Performance in a Discrimination Task. — 42983971
-- [Europe PMC] Learning proximal cyclic sighing buffers anxiety across learning moments and boredom across days. — 43020829
-- [Europe PMC] Box Breathing for Stress Regulation, Attention, and Performance: A Narrative Review. — 43075207
 
 ## BA-P0-02
 
@@ -39,17 +28,6 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
 - [Europe PMC] For whom does a brief mindfulness induction work? An exploration of the moderating role of individual differences in the effect of mindfulness induction on executive functioning and mind-wandering. — 43087076
 - [Europe PMC] Effects of Cognitive Behavioral Interventions on Core Symptom Dimensions of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. — 43088318
-
-## BA-P0-04
-
-- [Europe PMC] The impact of exercise interventions on cognitive frailty: a scoping review of outcomes and biological mechanisms. — 41602035
-- [Europe PMC] Movement-Based Interventions in Pre-Frail and Frail Older Adults: An Integrative Review of Clinical, Digital, and Implementation Evidence. — 41710114
-- [Europe PMC] Mapping Evidence on the Effectiveness of Mind-Body Interventions and Brain Gym on Cognitive Function in Older Adults: A Scoping Review. — 41939577
-- [Europe PMC] Global perspectives and clinical trends in Qigong research: a bibliometric and visual analysis (2005-2025). — 42180717
-- [Europe PMC] Effects of Traditional Chinese Mind-Body Exercise on Physical Function in Older Adults with Sarcopenia and Frailty: A Meta-Analysis of Randomized Controlled Trials. — 42651433
-- [Europe PMC] Effects of Health Qigong on quality of life, physical function, and mental health in older adults: a systematic review and meta-analysis of randomized controlled trials. — 42698455
-- [Europe PMC] Exercise, Sleep, and Cognitive Performance in Older Adults: A Structured Review of Mechanisms and Clinical Implications. — 42783405
-- [Europe PMC] The Science of Tai Chi and Qigong as Whole Person Health, April 30-May 1, 2026, Harvard Medical School, Boston, MA — PMC13294534
 
 ## BA-P0-05
 
@@ -84,17 +62,6 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] An exploratory study of breathwork-induced altered states of consciousness in experienced practitioners: the airways to alteration (A2A) trial. — 42359292
 - [Europe PMC] Ayurveda Treatments for Insomnia: A Narrative Review. — 42739755
 
-## BA-P1-03
-
-- [Europe PMC] Connectedness: The Updated and Expanded Pillar of Lifestyle Psychiatry and Lifestyle Medicine. — 40469950
-- [Europe PMC] Comparing the biopsychosocial impact of group singing and yoga activities in older adults living with Parkinson's disease. — 40695844
-- [Europe PMC] Shared breath of joy enhances empathy through breathing synchronization. — 41491824
-- [Europe PMC] A Preschool Rhythm and Movement Intervention: RCT Evidence for Improved Social and Behavioral Development. — 41595041
-- [Europe PMC] Staging the stands: the ritual choreography of sports fandom and collective emotion regulation. — 42137408
-- [Europe PMC] Humming and Homeostasis: Insights from Infants, Mothers, Mantras and Caregiving. — 42193684
-- [Europe PMC] Synchrony and Reciprocity in Rhythmic Interaction. — 42325126
-- [Europe PMC] Critical Review on the Development and Evolution of Beat Perception. — 42720138
-
 ## BA-P1-04
 
 - [Europe PMC] Behavior Change and Compliance Outcomes of a Novel Web-Based Health Behavior Tool Integrated Into Certified Exercise Practitioner Services: Twelve-Week, Two-Arm, Randomized Pre-Post Trial. — 42815033
@@ -128,3 +95,8 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] ABSTRACTS FOR SYMPOSIA — PMC12945368
 - [Europe PMC] Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness — PMC13823481
 
+## Collector errors
+
+- BA-P0-01 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P0-04 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P1-03 / Europe PMC: TimeoutError: The read operation timed out
