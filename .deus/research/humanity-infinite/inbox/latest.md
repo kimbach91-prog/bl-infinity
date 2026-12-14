@@ -1,11 +1,22 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-14T12:29:57.005334+00:00
-- Records: 67
-- Digest: `5089d03a603db8a841d744647b83482cb8f80e92ee9a9c893b6fd68c26ccff9b`
+- Generated: 2026-12-14T18:23:50.900589+00:00
+- Records: 75
+- Digest: `fabcf46bc78b3e6051b5fc30ed276c4bb1c5a5d6bc1561c77f63acd48ce80bbb`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
+
+## BA-P0-01
+
+- [Europe PMC] The A52 Breath Method: A Narrative Review of Breathwork for Mental Health and Stress Resilience. — 40792649
+- [Europe PMC] Regulation as modulation: autonomic flexibility as a physiological buffer in bipolar II disorder - a perspective on somatic regulation and mood stability. — 41480343
+- [Europe PMC] Examining the Effectiveness of Breathwork to Improve Resilience and Psychological Wellbeing While Reducing Anxiety, Depression, Stress, and Insomnia in Paramedicine Students: A Single-Blind Randomised Controlled Trial. — 41787752
+- [Europe PMC] Neurophysiological mechanisms of breathing-based well-being practices: a narrative review for clinical application. — 42487760
+- [Europe PMC] Effects of a brief resonance frequency breathing intervention on heart rate variability and perceived stress in postgraduate students: a pilot and feasibility study. — 42908962
+- [Europe PMC] Effects of Short-Term Breathwork on Respiration and Cognitive Performance in a Discrimination Task. — 42983971
+- [Europe PMC] Learning proximal cyclic sighing buffers anxiety across learning moments and boredom across days. — 43020829
+- [Europe PMC] Box Breathing for Stress Regulation, Attention, and Performance: A Narrative Review. — 43075207
 
 ## BA-P0-02
 
@@ -21,6 +32,13 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 ## BA-P0-03
 
 - [ClinicalTrials.gov] INSIGHT, A Comprehensive, Multidisciplinary Brain Training System — NCT02780739
+- [Europe PMC] Efficacy of mindfulness-based interventions for children and adolescents with attention deficit hyperactivity disorder: a systematic review and meta-analysis. — 42819275
+- [Europe PMC] Unleashing children's potential: An evidence-based narrative review of strategies to enhance cognitive function and intelligence in school-age children. — 42964693
+- [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
+- [Europe PMC] For whom does a brief mindfulness induction work? An exploration of the moderating role of individual differences in the effect of mindfulness induction on executive functioning and mind-wandering. — 43087076
+- [Europe PMC] Effects of Cognitive Behavioral Interventions on Core Symptom Dimensions of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. — 43088318
+- [Europe PMC] Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function. — 43115955
+- [Europe PMC] Effects of Physical Exercise on Adults with Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis. — 43173585
 
 ## BA-P0-04
 
@@ -32,17 +50,6 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Exercise, Sleep, and Cognitive Performance in Older Adults: A Structured Review of Mechanisms and Clinical Implications. — 42783405
 - [Europe PMC] Thematic and science mapping of traditional Chinese exercises in mental health research: a hybrid scientometric and topic modelling synthesis — PMC13855528
 - [Europe PMC] Effects of information and communication technology-based mind–body exercise on cognitive and physical function in patients with mild cognitive impairment: a systematic review and meta-analysis — PMC13856179
-
-## BA-P0-05
-
-- [Europe PMC] The bodily self in fibromyalgia: A systematic review and meta-analysis of body image, body representation, and interoceptive dysfunction. — 42389825
-- [Europe PMC] The body before the dance somatic codification, elemental self-regulation, and contemplative recognition in the Naṭarāja tradition. — 42620348
-- [Europe PMC] Placebo Analgesia Does Not Generalize From Pain to Interoceptive Abilities: A Preregistered Exploratory Study. — 42667300
-- [Europe PMC] Preparing the body for psilocybin therapy: receptive and generative interoception in cancer patients. — 42922907
-- [Europe PMC] Mechanisms of impaired awareness of hypoglycaemia: Lessons from neuroimaging. — 42995407
-- [Europe PMC] Making sense of sensation: a framework of interoceptive attribution and appraisal with clinical applications. — 43007828
-- [Europe PMC] A Practical Guide to Understanding Interoception and Translating Knowledge into Practice. — 43089670
-- [Europe PMC] Mounted equine-assisted services as a bottom-up intervention for trust building and autonomic regulation — PMC13844691
 
 ## BA-P0-06
 
@@ -58,17 +65,13 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 ## BA-P1-02
 
 - [ClinicalTrials.gov] Neural Markers of Balance in Adults With Brain Injury — NCT05895084
-
-## BA-P1-03
-
-- [Europe PMC] Aligned bodies, united hearts: embodied emotional dynamics of an Islamic ritual. — 39155713
-- [Europe PMC] Comparing the biopsychosocial impact of group singing and yoga activities in older adults living with Parkinson's disease. — 40695844
-- [Europe PMC] Shared breath of joy enhances empathy through breathing synchronization. — 41491824
-- [Europe PMC] A Preschool Rhythm and Movement Intervention: RCT Evidence for Improved Social and Behavioral Development. — 41595041
-- [Europe PMC] Staging the stands: the ritual choreography of sports fandom and collective emotion regulation. — 42137408
-- [Europe PMC] Humming and Homeostasis: Insights from Infants, Mothers, Mantras and Caregiving. — 42193684
-- [Europe PMC] Synchrony and Reciprocity in Rhythmic Interaction. — 42325126
-- [Europe PMC] Critical Review on the Development and Evolution of Beat Perception. — 42720138
+- [Europe PMC] Evidence-Based Clinical Effectiveness of Kundalini Yoga: Systematic Review of RCTs Across Multiple Health Conditions. — 40985958
+- [Europe PMC] Efficacy of an Online Yoga Module in Alleviating Premenstrual Symptoms of Working Women in India: A Nonrandomized Controlled Trial. — 41561711
+- [Europe PMC] Effects of Isha Yoga Practices on Health Outcomes: A Systematic Review of Controlled Studies. — 41694821
+- [Europe PMC] Mapping Evidence on the Effectiveness of Mind-Body Interventions and Brain Gym on Cognitive Function in Older Adults: A Scoping Review. — 41939577
+- [Europe PMC] Effectiveness of yoga therapy as an adjunct on mental health status, quality of life, and medication adherence among people living with HIV on antiretroviral therapy: A study protocol of a randomized controlled trial (ART YOGA). — 42044105
+- [Europe PMC] An exploratory study of breathwork-induced altered states of consciousness in experienced practitioners: the airways to alteration (A2A) trial. — 42359292
+- [Europe PMC] Ayurveda Treatments for Insomnia: A Narrative Review. — 42739755
 
 ## BA-P1-04
 
@@ -105,7 +108,5 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 
 ## Collector errors
 
-- BA-P0-01 / Europe PMC: TimeoutError: The read operation timed out
-- BA-P0-03 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
-- BA-P1-01 / Europe PMC: TimeoutError: The read operation timed out
-- BA-P1-02 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P0-05 / Europe PMC: TimeoutError: The read operation timed out
+- BA-P1-03 / Europe PMC: TimeoutError: The read operation timed out
