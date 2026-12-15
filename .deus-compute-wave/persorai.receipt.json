@@ -2,12 +2,12 @@
   "provider": "PERSORAI",
   "endpoint": "https://persorai.com/v1/chat/completions",
   "requested_model": "@cf/zai-org/glm-5.2",
-  "http_status": 200,
-  "latency_ms": 1241,
+  "http_status": 404,
+  "latency_ms": 747,
   "exact_contract": false,
-  "response_digest": "da5f3dd59b89ebffdb73c86be9352e31724bc383ec04c6e60f54dd6ddce7afcc",
+  "response_digest": "7d04f7431bbfa41a04bcc7e6b98b9de0d919756c4c671c5785c99fff45f16402",
   "auth_mode": "PUBLIC_ANY_BEARER",
-  "provider_execution": true,
+  "provider_execution": false,
   "canonical_write": false,
   "settlement": false
 }
