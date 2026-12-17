@@ -1,9 +1,9 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-17T00:33:45.394414+00:00
+- Generated: 2026-12-17T06:25:37.262267+00:00
 - Records: 3
 - Digest: `a007ce47b1425702ec49e47a1e6fe4f4865f85683140ed3c02a700e4fb180876`
-- Changed since previous packet: `True`
+- Changed since previous packet: `False`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
 
@@ -22,14 +22,14 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 ## Collector errors
 
 - BA-P0-01 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P0-02 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P0-03 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P0-04 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P0-05 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P0-06 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P1-01 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P1-02 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P1-03 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P1-04 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P2-01 / Europe PMC: HTTPError: HTTP Error 503: 
-- BA-P2-02 / Europe PMC: HTTPError: HTTP Error 503: 
+- BA-P0-02 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P0-03 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P0-04 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P0-05 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P0-06 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P1-01 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P1-02 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P1-03 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P1-04 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P2-01 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
+- BA-P2-02 / Europe PMC: HTTPError: HTTP Error 503: Service Temporarily Unavailable
