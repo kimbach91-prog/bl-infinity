@@ -1,22 +1,11 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-17T18:18:32.464566+00:00
-- Records: 91
-- Digest: `4b2597a2a4fb2f398647549ea1449807db7a623eb590a5bae66c8e999ec9696d`
+- Generated: 2026-12-18T06:25:13.073323+00:00
+- Records: 75
+- Digest: `a3468535b04fc40af9cec29c6c0b1633547d4b02f80e578be2e3cc839c62c85e`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
-
-## BA-P0-01
-
-- [Europe PMC] The A52 Breath Method: A Narrative Review of Breathwork for Mental Health and Stress Resilience. — 40792649
-- [Europe PMC] Regulation as modulation: autonomic flexibility as a physiological buffer in bipolar II disorder - a perspective on somatic regulation and mood stability. — 41480343
-- [Europe PMC] Examining the Effectiveness of Breathwork to Improve Resilience and Psychological Wellbeing While Reducing Anxiety, Depression, Stress, and Insomnia in Paramedicine Students: A Single-Blind Randomised Controlled Trial. — 41787752
-- [Europe PMC] Neurophysiological mechanisms of breathing-based well-being practices: a narrative review for clinical application. — 42487760
-- [Europe PMC] Effects of a brief resonance frequency breathing intervention on heart rate variability and perceived stress in postgraduate students: a pilot and feasibility study. — 42908962
-- [Europe PMC] Effects of Short-Term Breathwork on Respiration and Cognitive Performance in a Discrimination Task. — 42983971
-- [Europe PMC] Learning proximal cyclic sighing buffers anxiety across learning moments and boredom across days. — 43020829
-- [Europe PMC] Box Breathing for Stress Regulation, Attention, and Performance: A Narrative Review. — 43075207
 
 ## BA-P0-02
 
@@ -32,13 +21,6 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 ## BA-P0-03
 
 - [ClinicalTrials.gov] INSIGHT, A Comprehensive, Multidisciplinary Brain Training System — NCT02780739
-- [Europe PMC] Efficacy of mindfulness-based interventions for children and adolescents with attention deficit hyperactivity disorder: a systematic review and meta-analysis. — 42819275
-- [Europe PMC] Unleashing children's potential: An evidence-based narrative review of strategies to enhance cognitive function and intelligence in school-age children. — 42964693
-- [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
-- [Europe PMC] For whom does a brief mindfulness induction work? An exploration of the moderating role of individual differences in the effect of mindfulness induction on executive functioning and mind-wandering. — 43087076
-- [Europe PMC] Effects of Cognitive Behavioral Interventions on Core Symptom Dimensions of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. — 43088318
-- [Europe PMC] Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function. — 43115955
-- [Europe PMC] The effects of mindfulness-based interventions on attention and flow in athletes: a meta-analysis of randomized controlled trials. — 43189267
 
 ## BA-P0-04
 
@@ -128,3 +110,7 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] ABSTRACTS FOR SYMPOSIA — PMC12945368
 - [Europe PMC] Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness — PMC13823481
 
+## Collector errors
+
+- BA-P0-01 / Europe PMC: HTTPError: HTTP Error 503: 
+- BA-P0-03 / Europe PMC: HTTPError: HTTP Error 503: 
