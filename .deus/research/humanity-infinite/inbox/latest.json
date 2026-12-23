@@ -2,14 +2,14 @@
   "schema": "HUYENCO_HUMANITY_INFINITE_EVIDENCE_PACKET/v1",
   "agent_id": "BL-HC-01",
   "project": "HUMANITY-INFINITE/BODY-ASCENSION",
-  "generated_at_utc": "2026-12-22T00:34:37.443122+00:00",
+  "generated_at_utc": "2026-12-23T00:35:08.148176+00:00",
   "query_set": ".deus/research/humanity-infinite/collector/queries.json",
   "sources": [
     "Europe PMC",
     "ClinicalTrials.gov"
   ],
   "record_count": 91,
-  "digest_sha256": "af2ea44e16cf8b6ce41bb32f89a0751583959f01fcbca41cd88f4c32e618db56",
+  "digest_sha256": "970b94decefbdb98e72ed7a97c74471d86d81ce2c09391fa3d4a81c1977b73f2",
   "errors": [],
   "records": [
     {
@@ -687,7 +687,7 @@
       "journal": "Altern Ther Health Med",
       "pub_year": "2026",
       "doi": null,
-      "cited_by_count": 1,
+      "cited_by_count": 3,
       "is_open_access": "N",
       "url": "https://europepmc.org/article/MED/40985958"
     },
