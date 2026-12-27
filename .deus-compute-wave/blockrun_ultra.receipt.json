@@ -2,12 +2,12 @@
   "provider": "BLOCKRUN_ULTRA",
   "endpoint": "https://blockrun.ai/api/v1/chat/completions",
   "requested_model": "nvidia/nemotron-3-ultra-550b",
-  "http_status": 200,
-  "latency_ms": 1596,
-  "exact_contract": true,
-  "response_digest": "df3373c5cdcf2e9cc8433df81fe0cc6f9dc20b3f36386f6eb56341629d2ccf8c",
+  "http_status": 429,
+  "latency_ms": 185,
+  "exact_contract": false,
+  "response_digest": "724b349adeced3ce6a5b86b74aee4df92e8b00b1ce58a2381bca03315c9bfc86",
   "auth_mode": "NO_AUTH_HEADER",
-  "provider_execution": true,
+  "provider_execution": false,
   "canonical_write": false,
   "settlement": false
 }
