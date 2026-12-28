@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-27T12:21:39.659935+00:00
+- Generated: 2026-12-28T06:34:22.069720+00:00
 - Records: 91
-- Digest: `6a2f149e5822336443cf7b8b6f7658775cd0e3ad9c1688e60b04d9c843c0ef3a`
+- Digest: `85e6b536a97b58a780545e013a6c801e7d1e27c3ab139dc0185cbc0850a573f8`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.

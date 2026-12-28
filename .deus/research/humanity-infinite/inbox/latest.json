@@ -2,14 +2,14 @@
   "schema": "HUYENCO_HUMANITY_INFINITE_EVIDENCE_PACKET/v1",
   "agent_id": "BL-HC-01",
   "project": "HUMANITY-INFINITE/BODY-ASCENSION",
-  "generated_at_utc": "2026-12-27T12:21:39.659935+00:00",
+  "generated_at_utc": "2026-12-28T06:34:22.069720+00:00",
   "query_set": ".deus/research/humanity-infinite/collector/queries.json",
   "sources": [
     "Europe PMC",
     "ClinicalTrials.gov"
   ],
   "record_count": 91,
-  "digest_sha256": "6a2f149e5822336443cf7b8b6f7658775cd0e3ad9c1688e60b04d9c843c0ef3a",
+  "digest_sha256": "85e6b536a97b58a780545e013a6c801e7d1e27c3ab139dc0185cbc0850a573f8",
   "errors": [],
   "records": [
     {
@@ -752,7 +752,7 @@
       "journal": "Front Psychol",
       "pub_year": "2026",
       "doi": "10.3389/fpsyg.2026.1851882",
-      "cited_by_count": 0,
+      "cited_by_count": 2,
       "is_open_access": "Y",
       "url": "https://europepmc.org/article/MED/42359292"
     },
