@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-28T06:34:22.069720+00:00
-- Records: 91
-- Digest: `85e6b536a97b58a780545e013a6c801e7d1e27c3ab139dc0185cbc0850a573f8`
+- Generated: 2026-12-28T12:24:32.303144+00:00
+- Records: 90
+- Digest: `1eb8481b8ad39566f42129495c31c05516249e3977f14fd7637b4e014c1cff52`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -60,7 +60,6 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Mechanisms of impaired awareness of hypoglycaemia: Lessons from neuroimaging. — 42995407
 - [Europe PMC] Making sense of sensation: a framework of interoceptive attribution and appraisal with clinical applications. — 43007828
 - [Europe PMC] A Practical Guide to Understanding Interoception and Translating Knowledge into Practice. — 43089670
-- [Europe PMC] Mounted equine-assisted services as a bottom-up intervention for trust building and autonomic regulation — PMC13844691
 
 ## BA-P0-06
 
