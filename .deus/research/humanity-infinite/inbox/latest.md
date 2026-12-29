@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-28T18:20:35.584596+00:00
-- Records: 91
-- Digest: `7f2de4a5b1a76cbc964c7dbd82651ca617a8ea67a61d9b77873f98ce3d006443`
+- Generated: 2026-12-29T18:21:56.083701+00:00
+- Records: 83
+- Digest: `e11a4872ae3bdbbf45f653874a160d4b92d30967b53c6cb103b01658d83c952b`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -33,23 +33,12 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 
 - [ClinicalTrials.gov] INSIGHT, A Comprehensive, Multidisciplinary Brain Training System — NCT02780739
 - [Europe PMC] Efficacy of mindfulness-based interventions for children and adolescents with attention deficit hyperactivity disorder: a systematic review and meta-analysis. — 42819275
-- [Europe PMC] Unleashing children's potential: An evidence-based narrative review of strategies to enhance cognitive function and intelligence in school-age children. — 42964693
 - [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
 - [Europe PMC] Effects of Cognitive Behavioral Interventions on Core Symptom Dimensions of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. — 43088318
-- [Europe PMC] Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function. — 43115955
 - [Europe PMC] The effects of mindfulness-based interventions on attention and flow in athletes: a meta-analysis of randomized controlled trials. — 43189267
 - [Europe PMC] Non-pharmacological Approaches to Preserving Cognitive Functions in Normative Aging: A Narrative Review. — 43214204
-
-## BA-P0-04
-
-- [Europe PMC] The impact of exercise interventions on cognitive frailty: a scoping review of outcomes and biological mechanisms. — 41602035
-- [Europe PMC] Mapping Evidence on the Effectiveness of Mind-Body Interventions and Brain Gym on Cognitive Function in Older Adults: A Scoping Review. — 41939577
-- [Europe PMC] Global perspectives and clinical trends in Qigong research: a bibliometric and visual analysis (2005-2025). — 42180717
-- [Europe PMC] Effects of Traditional Chinese Mind-Body Exercise on Physical Function in Older Adults with Sarcopenia and Frailty: A Meta-Analysis of Randomized Controlled Trials. — 42651433
-- [Europe PMC] Effects of Health Qigong on quality of life, physical function, and mental health in older adults: a systematic review and meta-analysis of randomized controlled trials. — 42698455
-- [Europe PMC] Exercise, Sleep, and Cognitive Performance in Older Adults: A Structured Review of Mechanisms and Clinical Implications. — 42783405
-- [Europe PMC] Thematic and science mapping of traditional Chinese exercises in mental health research: a hybrid scientometric and topic modelling synthesis — PMC13855528
-- [Europe PMC] Effects of information and communication technology-based mind–body exercise on cognitive and physical function in patients with mild cognitive impairment: a systematic review and meta-analysis — PMC13856179
+- [Europe PMC] Effects of mindfulness-based programs on social skills and school climate in children and adolescents: a systematic review. — 43249793
+- [Europe PMC] Maladaptive cognitive entrenchment: a neurobiological model of chronic occupational stress adaptation in healthcare clinicians and targeted neuroplasticity interventions — PMC13855729
 
 ## BA-P0-05
 
@@ -71,7 +60,7 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Dance-based exercise for healthy brain aging in older adults: integrating neuroplasticity, cognitive reserve, physical fitness, social engagement, and mental well-being. — 43065970
 - [Europe PMC] Exercise in Multiple Sclerosis: Mechanisms, Clinical Benefits, Potential Disease-Modifying Effects, and Practical Recommendations. — 43091696
 - [Europe PMC] Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function. — 43115955
-- [Europe PMC] Neurobiology of Intelligence: Emotional, Social, and Spiritual Dimensions in the Light of Neuroplasticity. — 43122306
+- [Europe PMC] Dance movement therapy and dance-based interventions in depression and neurodegenerative disorders: clinical outcomes and hypothesis-generating links with stress physiology, neuroplasticity, and immune signaling. — 43246766
 
 ## BA-P1-02
 
@@ -101,21 +90,21 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] The Vicious Cycle of Sleep Disruption and Inflammaging: Mechanisms, Consequences, and Therapeutic Opportunities. — 42982749
 - [Europe PMC] Translating Geroscience Into Clinical Practice: Molecular Targets, Emerging Therapies, and Lifestyle Strategies for Healthy Longevity. — 43034819
 - [Europe PMC] Skin Longevity Medicine: A Hierarchical Framework for Personalized Skin Health and Aging Intervention. — 43036749
-- [Europe PMC] Tennis Participation Across the Lifespan: Functional and Health-Related Evidence Relevant to Healthy Aging. — 43081383
 - [Europe PMC] Extending Healthspan Through Lifestyle: Nutrition, Physical Activity, Sleep, and Other Modifiable Behaviors-A Narrative Review. — 43092931
 - [Europe PMC] Medicine 3.0: perspectives for workplace health. — 43151287
 - [Europe PMC] The Female Epigenetic Chronometer: From Fetal Programming and Gestational Stress to Menopausal Longevity. — 43162901
+- [Europe PMC] Yojo 2.0: a Japanese living-guidance framework for healthy longevity. — 43249690
 
 ## BA-P2-01
 
 - [Europe PMC] Biofield Therapies: Guidelines for Reporting Clinical Trials. — 38300148
-- [Europe PMC] Biofield Therapies: Guidelines for Reporting Clinical Trials. — 38304734
 - [Europe PMC] Amelioration of Adults' Mental Health Conditions and Symptoms Through Spiritual Energy Therapy: Randomized Controlled Trial. — 40931401
 - [Europe PMC] Experiences with Qi and changes in post-acute sequelae of COVID-19 (PASC) symptoms with qigong: a qualitative analysis of participants' experiences in a pilot clinical trial. — 41316170
 - [Europe PMC] The Application of Reiki Therapy on Stress, Anxiety, and Well-Being in Health care Workers During the COVID-19 Pandemic: An Integrative Review. — 41433417
 - [Europe PMC] Exploring the mechanisms of biofield therapy through joint electrophysiological recordings in humans and mice. — 42305856
 - [Europe PMC] Touch-based interventions, biofield therapies, and hypnosis for pain management: a scoping review of complementary approaches in physiotherapy. — 42625788
 - [Europe PMC] Enhancing self-efficacy in nursing internship students through Reiki practices: A randomized controlled trial. — 42626333
+- [Europe PMC] Evidence, plausibility and potential double standards: challenges to integrating conventional and complementary/integrative medicine -a critical review. — 43245476
 
 ## BA-P2-02
 
@@ -128,3 +117,6 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] ABSTRACTS FOR SYMPOSIA — PMC12945368
 - [Europe PMC] Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness — PMC13823481
 
+## Collector errors
+
+- BA-P0-04 / Europe PMC: TimeoutError: The read operation timed out

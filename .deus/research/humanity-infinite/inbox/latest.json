@@ -2,15 +2,21 @@
   "schema": "HUYENCO_HUMANITY_INFINITE_EVIDENCE_PACKET/v1",
   "agent_id": "BL-HC-01",
   "project": "HUMANITY-INFINITE/BODY-ASCENSION",
-  "generated_at_utc": "2026-12-28T18:20:35.584596+00:00",
+  "generated_at_utc": "2026-12-29T18:21:56.083701+00:00",
   "query_set": ".deus/research/humanity-infinite/collector/queries.json",
   "sources": [
     "Europe PMC",
     "ClinicalTrials.gov"
   ],
-  "record_count": 91,
-  "digest_sha256": "7f2de4a5b1a76cbc964c7dbd82651ca617a8ea67a61d9b77873f98ce3d006443",
-  "errors": [],
+  "record_count": 83,
+  "digest_sha256": "e11a4872ae3bdbbf45f653874a160d4b92d30967b53c6cb103b01658d83c952b",
+  "errors": [
+    {
+      "track_id": "BA-P0-04",
+      "source": "Europe PMC",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ],
   "records": [
     {
       "track_id": "BA-P0-01",
@@ -264,19 +270,6 @@
     {
       "track_id": "BA-P0-03",
       "source": "Europe PMC",
-      "source_id": "42964693",
-      "title": "Unleashing children's potential: An evidence-based narrative review of strategies to enhance cognitive function and intelligence in school-age children.",
-      "author": "Al-Beltagi M.",
-      "journal": "World J Clin Pediatr",
-      "pub_year": "2026",
-      "doi": "10.5409/wjcp.120091",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42964693"
-    },
-    {
-      "track_id": "BA-P0-03",
-      "source": "Europe PMC",
       "source_id": "43061022",
       "title": "Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices.",
       "author": "Nistor A, Fotakopoulos G, Vasilopoulou MA, Kavouridis VK, Foroglou N.",
@@ -299,19 +292,6 @@
       "cited_by_count": 0,
       "is_open_access": "Y",
       "url": "https://europepmc.org/article/MED/43088318"
-    },
-    {
-      "track_id": "BA-P0-03",
-      "source": "Europe PMC",
-      "source_id": "43115955",
-      "title": "Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function.",
-      "author": "Cui C, Liang W, Liu X.",
-      "journal": "Front Neurol",
-      "pub_year": "2026",
-      "doi": "10.3389/fneur.2026.1904734",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/43115955"
     },
     {
       "track_id": "BA-P0-03",
@@ -342,6 +322,19 @@
     {
       "track_id": "BA-P0-03",
       "source": "Europe PMC",
+      "source_id": "43249793",
+      "title": "Effects of mindfulness-based programs on social skills and school climate in children and adolescents: a systematic review. ",
+      "author": "Chirinos J, Laurentz A, Ramos N, Jiménez Ó.",
+      "journal": "Front Psychol",
+      "pub_year": "2026",
+      "doi": "10.3389/fpsyg.2026.2029953",
+      "cited_by_count": 0,
+      "is_open_access": "Y",
+      "url": "https://europepmc.org/article/MED/43249793"
+    },
+    {
+      "track_id": "BA-P0-03",
+      "source": "Europe PMC",
       "source_id": "PMC13855729",
       "title": "Maladaptive cognitive entrenchment: a neurobiological model of chronic occupational stress adaptation in healthcare clinicians and targeted neuroplasticity interventions",
       "author": "Bentz B, Malas A, Alexander J.",
@@ -353,103 +346,12 @@
       "url": null
     },
     {
-      "track_id": "BA-P0-04",
+      "track_id": "BA-P0-03",
       "source": "Europe PMC",
-      "source_id": "41602035",
-      "title": "The impact of exercise interventions on cognitive frailty: a scoping review of outcomes and biological mechanisms.",
-      "author": "He X, Jiao Y, Ma L, Zhang B, Zhu L.",
-      "journal": "Front Public Health",
-      "pub_year": "2025",
-      "doi": "10.3389/fpubh.2025.1738522",
-      "cited_by_count": 6,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/41602035"
-    },
-    {
-      "track_id": "BA-P0-04",
-      "source": "Europe PMC",
-      "source_id": "41939577",
-      "title": "Mapping Evidence on the Effectiveness of Mind-Body Interventions and Brain Gym on Cognitive Function in Older Adults: A Scoping Review.",
-      "author": "Sakpal S, Ganvir S, Suvarna D, Ranade P, Pitchai P.",
-      "journal": "Cureus",
-      "pub_year": "2026",
-      "doi": "10.7759/cureus.104687",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/41939577"
-    },
-    {
-      "track_id": "BA-P0-04",
-      "source": "Europe PMC",
-      "source_id": "42180717",
-      "title": "Global perspectives and clinical trends in Qigong research: a bibliometric and visual analysis (2005-2025).",
-      "author": "Wang Z, You Y, Zhang X, Wang J, Sun Y.",
-      "journal": "Front Med (Lausanne)",
-      "pub_year": "2026",
-      "doi": "10.3389/fmed.2026.1707980",
-      "cited_by_count": 1,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42180717"
-    },
-    {
-      "track_id": "BA-P0-04",
-      "source": "Europe PMC",
-      "source_id": "42651433",
-      "title": "Effects of Traditional Chinese Mind-Body Exercise on Physical Function in Older Adults with Sarcopenia and Frailty: A Meta-Analysis of Randomized Controlled Trials.",
-      "author": "Zhou J, So WY, Shin M.",
-      "journal": "Healthcare (Basel)",
-      "pub_year": "2026",
-      "doi": "10.3390/healthcare14162664",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42651433"
-    },
-    {
-      "track_id": "BA-P0-04",
-      "source": "Europe PMC",
-      "source_id": "42698455",
-      "title": "Effects of Health Qigong on quality of life, physical function, and mental health in older adults: a systematic review and meta-analysis of randomized controlled trials.",
-      "author": "Liang SH, Zhao MY, Huang SM, Dou QF, Zhang YK.",
-      "journal": "Front Public Health",
-      "pub_year": "2026",
-      "doi": "10.3389/fpubh.2026.1916466",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42698455"
-    },
-    {
-      "track_id": "BA-P0-04",
-      "source": "Europe PMC",
-      "source_id": "42783405",
-      "title": "Exercise, Sleep, and Cognitive Performance in Older Adults: A Structured Review of Mechanisms and Clinical Implications.",
-      "author": "Vieira EFFS, Olegário RL, Goulart C, Nóbrega OT, Frimpong E, Paez A, Dang-Vu TT, Camargos EF.",
-      "journal": "Med Sci (Basel)",
-      "pub_year": "2026",
-      "doi": "10.3390/medsci14050532",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42783405"
-    },
-    {
-      "track_id": "BA-P0-04",
-      "source": "Europe PMC",
-      "source_id": "PMC13855528",
-      "title": "Thematic and science mapping of traditional Chinese exercises in mental health research: a hybrid scientometric and topic modelling synthesis",
-      "author": "Yu N, Tang Q, Mat Ludin A.",
-      "journal": "Front Psychol",
-      "pub_year": null,
-      "doi": null,
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": null
-    },
-    {
-      "track_id": "BA-P0-04",
-      "source": "Europe PMC",
-      "source_id": "PMC13856179",
-      "title": "Effects of information and communication technology-based mind–body exercise on cognitive and physical function in patients with mild cognitive impairment: a systematic review and meta-analysis",
-      "author": "Feng F, Zou H, Zhuang Y, Xie J, Xu Y, Huang J, Tao J, Liu Z.",
-      "journal": "Front Public Health",
+      "source_id": "PMC13916238",
+      "title": "Decision-making in adolescents with problematic internet use: neurocognitive evidence and advances in intervention research",
+      "author": "Ma P, Tang Q, Zhao Y, Feng S, Lu J.",
+      "journal": "Front Psychiatry",
       "pub_year": null,
       "doi": null,
       "cited_by_count": 0,
@@ -654,15 +556,15 @@
     {
       "track_id": "BA-P0-06",
       "source": "Europe PMC",
-      "source_id": "43122306",
-      "title": "Neurobiology of Intelligence: Emotional, Social, and Spiritual Dimensions in the Light of Neuroplasticity.",
-      "author": "Nistor A, Fotakopoulos G, Kavouridis VK, Vasilopoulou MA, Foroglou N.",
-      "journal": "Cureus",
+      "source_id": "43246766",
+      "title": "Dance movement therapy and dance-based interventions in depression and neurodegenerative disorders: clinical outcomes and hypothesis-generating links with stress physiology, neuroplasticity, and immune signaling. ",
+      "author": "Dai W, Gao P.",
+      "journal": "Front Immunol",
       "pub_year": "2026",
-      "doi": "10.7759/cureus.118950",
+      "doi": "10.3389/fimmu.2026.1997046",
       "cited_by_count": 0,
       "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/43122306"
+      "url": "https://europepmc.org/article/MED/43246766"
     },
     {
       "track_id": "BA-P1-02",
@@ -941,19 +843,6 @@
     {
       "track_id": "BA-P1-04",
       "source": "Europe PMC",
-      "source_id": "43081383",
-      "title": "Tennis Participation Across the Lifespan: Functional and Health-Related Evidence Relevant to Healthy Aging.",
-      "author": "Dualde-Beltrán D, Crespo M, Martínez-Gallego R.",
-      "journal": "J Funct Morphol Kinesiol",
-      "pub_year": "2026",
-      "doi": "10.3390/jfmk11040483",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/43081383"
-    },
-    {
-      "track_id": "BA-P1-04",
-      "source": "Europe PMC",
       "source_id": "43092931",
       "title": "Extending Healthspan Through Lifestyle: Nutrition, Physical Activity, Sleep, and Other Modifiable Behaviors-A Narrative Review.",
       "author": "Sarić A, Matovinović M, Sorić T, Ivanišin A, Milić M, Klarin I, Matek Sarić M.",
@@ -991,6 +880,19 @@
       "url": "https://europepmc.org/article/MED/43162901"
     },
     {
+      "track_id": "BA-P1-04",
+      "source": "Europe PMC",
+      "source_id": "43249690",
+      "title": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity. ",
+      "author": "Abe H, Abe T, Uemura N.",
+      "journal": "Front Aging",
+      "pub_year": "2026",
+      "doi": "10.3389/fragi.2026.2032391",
+      "cited_by_count": 0,
+      "is_open_access": "Y",
+      "url": "https://europepmc.org/article/MED/43249690"
+    },
+    {
       "track_id": "BA-P2-01",
       "source": "Europe PMC",
       "source_id": "38300148",
@@ -1002,19 +904,6 @@
       "cited_by_count": 3,
       "is_open_access": "Y",
       "url": "https://europepmc.org/article/MED/38300148"
-    },
-    {
-      "track_id": "BA-P2-01",
-      "source": "Europe PMC",
-      "source_id": "38304734",
-      "title": "Biofield Therapies: Guidelines for Reporting Clinical Trials.",
-      "author": "Hammerschlag R, Sprengel M, Baldwin AL.",
-      "journal": "Glob Adv Integr Med Health",
-      "pub_year": "2024",
-      "doi": "10.1177/27536130231202501",
-      "cited_by_count": 4,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/38304734"
     },
     {
       "track_id": "BA-P2-01",
@@ -1093,6 +982,19 @@
       "cited_by_count": 0,
       "is_open_access": "Y",
       "url": "https://europepmc.org/article/MED/42626333"
+    },
+    {
+      "track_id": "BA-P2-01",
+      "source": "Europe PMC",
+      "source_id": "43245476",
+      "title": "Evidence, plausibility and potential double standards: challenges to integrating conventional and complementary/integrative medicine -a critical review. ",
+      "author": "Cáceres CF, Villar-López M.",
+      "journal": "Front Med (Lausanne)",
+      "pub_year": "2026",
+      "doi": "10.3389/fmed.2026.2034772",
+      "cited_by_count": 0,
+      "is_open_access": "Y",
+      "url": "https://europepmc.org/article/MED/43245476"
     },
     {
       "track_id": "BA-P2-02",
