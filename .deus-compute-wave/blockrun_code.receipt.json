@@ -2,12 +2,12 @@
   "provider": "BLOCKRUN_CODE",
   "endpoint": "https://blockrun.ai/api/v1/chat/completions",
   "requested_model": "cohere/north-mini-code",
-  "http_status": 200,
-  "latency_ms": 5152,
-  "exact_contract": true,
-  "response_digest": "027347122509305feb4a6269167cc120516a0053ed8041ee014efda9b4c5fec2",
+  "http_status": 429,
+  "latency_ms": 193,
+  "exact_contract": false,
+  "response_digest": "ed7ae2c4dc0bb83ebe786a9717a647f69e1235077516b1b50ff87d003aa918a1",
   "auth_mode": "NO_AUTH_HEADER",
-  "provider_execution": true,
+  "provider_execution": false,
   "canonical_write": false,
   "settlement": false
 }
