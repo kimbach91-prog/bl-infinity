@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-30T00:35:00.183359+00:00
+- Generated: 2026-12-30T12:23:25.659909+00:00
 - Records: 91
-- Digest: `d0c6af5873ef7fbc66d8bc236e8a2678197961887784b9bb86230bf2f5b1be77`
+- Digest: `c07f2c497fe85acf5dcaf6c1030762f3e95a04f282a9d213a712c1d74b821241`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -35,10 +35,10 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Efficacy of mindfulness-based interventions for children and adolescents with attention deficit hyperactivity disorder: a systematic review and meta-analysis. — 42819275
 - [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
 - [Europe PMC] Effects of Cognitive Behavioral Interventions on Core Symptom Dimensions of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents: A Systematic Review and Meta-Analysis. — 43088318
+- [Europe PMC] Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function. — 43115955
 - [Europe PMC] The effects of mindfulness-based interventions on attention and flow in athletes: a meta-analysis of randomized controlled trials. — 43189267
 - [Europe PMC] Non-pharmacological Approaches to Preserving Cognitive Functions in Normative Aging: A Narrative Review. — 43214204
 - [Europe PMC] Effects of mindfulness-based programs on social skills and school climate in children and adolescents: a systematic review. — 43249793
-- [Europe PMC] Maladaptive cognitive entrenchment: a neurobiological model of chronic occupational stress adaptation in healthcare clinicians and targeted neuroplasticity interventions — PMC13855729
 
 ## BA-P0-04
 

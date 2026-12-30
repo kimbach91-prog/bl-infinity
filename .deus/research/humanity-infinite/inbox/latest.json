@@ -2,14 +2,14 @@
   "schema": "HUYENCO_HUMANITY_INFINITE_EVIDENCE_PACKET/v1",
   "agent_id": "BL-HC-01",
   "project": "HUMANITY-INFINITE/BODY-ASCENSION",
-  "generated_at_utc": "2026-12-30T00:35:00.183359+00:00",
+  "generated_at_utc": "2026-12-30T12:23:25.659909+00:00",
   "query_set": ".deus/research/humanity-infinite/collector/queries.json",
   "sources": [
     "Europe PMC",
     "ClinicalTrials.gov"
   ],
   "record_count": 91,
-  "digest_sha256": "d0c6af5873ef7fbc66d8bc236e8a2678197961887784b9bb86230bf2f5b1be77",
+  "digest_sha256": "c07f2c497fe85acf5dcaf6c1030762f3e95a04f282a9d213a712c1d74b821241",
   "errors": [],
   "records": [
     {
@@ -290,6 +290,19 @@
     {
       "track_id": "BA-P0-03",
       "source": "Europe PMC",
+      "source_id": "43115955",
+      "title": "Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function.",
+      "author": "Cui C, Liang W, Liu X.",
+      "journal": "Front Neurol",
+      "pub_year": "2026",
+      "doi": "10.3389/fneur.2026.1904734",
+      "cited_by_count": 0,
+      "is_open_access": "Y",
+      "url": "https://europepmc.org/article/MED/43115955"
+    },
+    {
+      "track_id": "BA-P0-03",
+      "source": "Europe PMC",
       "source_id": "43189267",
       "title": "The effects of mindfulness-based interventions on attention and flow in athletes: a meta-analysis of randomized controlled trials.",
       "author": "Zhan H, Peng H, Duan M, Lin G, Song Y, Xiang M, Huang S.",
@@ -333,19 +346,6 @@
       "title": "Maladaptive cognitive entrenchment: a neurobiological model of chronic occupational stress adaptation in healthcare clinicians and targeted neuroplasticity interventions",
       "author": "Bentz B, Malas A, Alexander J.",
       "journal": "Front Hum Neurosci",
-      "pub_year": null,
-      "doi": null,
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": null
-    },
-    {
-      "track_id": "BA-P0-03",
-      "source": "Europe PMC",
-      "source_id": "PMC13916238",
-      "title": "Decision-making in adolescents with problematic internet use: neurocognitive evidence and advances in intervention research",
-      "author": "Ma P, Tang Q, Zhao Y, Feng S, Lu J.",
-      "journal": "Front Psychiatry",
       "pub_year": null,
       "doi": null,
       "cited_by_count": 0,
