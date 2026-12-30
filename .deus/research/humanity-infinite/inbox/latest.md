@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-29T18:21:56.083701+00:00
-- Records: 83
-- Digest: `e11a4872ae3bdbbf45f653874a160d4b92d30967b53c6cb103b01658d83c952b`
+- Generated: 2026-12-30T00:35:00.183359+00:00
+- Records: 91
+- Digest: `d0c6af5873ef7fbc66d8bc236e8a2678197961887784b9bb86230bf2f5b1be77`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -40,6 +40,17 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] Effects of mindfulness-based programs on social skills and school climate in children and adolescents: a systematic review. — 43249793
 - [Europe PMC] Maladaptive cognitive entrenchment: a neurobiological model of chronic occupational stress adaptation in healthcare clinicians and targeted neuroplasticity interventions — PMC13855729
 
+## BA-P0-04
+
+- [Europe PMC] The impact of exercise interventions on cognitive frailty: a scoping review of outcomes and biological mechanisms. — 41602035
+- [Europe PMC] Mapping Evidence on the Effectiveness of Mind-Body Interventions and Brain Gym on Cognitive Function in Older Adults: A Scoping Review. — 41939577
+- [Europe PMC] Global perspectives and clinical trends in Qigong research: a bibliometric and visual analysis (2005-2025). — 42180717
+- [Europe PMC] Effects of Traditional Chinese Mind-Body Exercise on Physical Function in Older Adults with Sarcopenia and Frailty: A Meta-Analysis of Randomized Controlled Trials. — 42651433
+- [Europe PMC] Effects of Health Qigong on quality of life, physical function, and mental health in older adults: a systematic review and meta-analysis of randomized controlled trials. — 42698455
+- [Europe PMC] Effect of Qigong-based traditional Chinese exercises on global and domain-specific cognitive function in older adults: a systematic review and meta-analysis. — 43247607
+- [Europe PMC] Thematic and science mapping of traditional Chinese exercises in mental health research: a hybrid scientometric and topic modelling synthesis — PMC13855528
+- [Europe PMC] Effects of information and communication technology-based mind–body exercise on cognitive and physical function in patients with mild cognitive impairment: a systematic review and meta-analysis — PMC13856179
+
 ## BA-P0-05
 
 - [Europe PMC] The bodily self in fibromyalgia: A systematic review and meta-analysis of body image, body representation, and interoceptive dysfunction. — 42389825
@@ -55,12 +66,12 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 
 - [Europe PMC] Music and Exercise in Concert: Uncovering Synergistic Mechanisms for Enhancing Brain Health and Cognitive Resilience-A Narrative Review. — 42670179
 - [Europe PMC] Effects of exercise on cognitive function in older adults: a systematic review and meta-analysis of the mediating role of sleep. — 42865364
-- [Europe PMC] Peripheral Brain-Derived Neurotrophic Factor Changes and Clinical Response to Electroconvulsive Therapy and Repetitive Transcranial Magnetic Stimulation in Major Depressive Disorder: A Systematic Review. — 42999924
 - [Europe PMC] Harnessing Neuroplasticity for Rehabilitation: The Combined Effects of Experiential Music, Intermittent Fasting, and Daily Cognitive-Mindfulness Practices. — 43061022
 - [Europe PMC] Dance-based exercise for healthy brain aging in older adults: integrating neuroplasticity, cognitive reserve, physical fitness, social engagement, and mental well-being. — 43065970
 - [Europe PMC] Exercise in Multiple Sclerosis: Mechanisms, Clinical Benefits, Potential Disease-Modifying Effects, and Practical Recommendations. — 43091696
 - [Europe PMC] Dispelling the fog of pain: evidence and potential mechanisms of traditional mind-body practices for chronic pain-related cognitive impairment-a review on brain fog and executive function. — 43115955
 - [Europe PMC] Dance movement therapy and dance-based interventions in depression and neurodegenerative disorders: clinical outcomes and hypothesis-generating links with stress physiology, neuroplasticity, and immune signaling. — 43246766
+- [Europe PMC] Editorial: Assessing physical activity &amp; exercise impact in dementia. — 43246852
 
 ## BA-P1-02
 
@@ -117,6 +128,3 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 - [Europe PMC] ABSTRACTS FOR SYMPOSIA — PMC12945368
 - [Europe PMC] Amygdala processing beyond awareness: a review of evidence and integrated network model of emotional consciousness — PMC13823481
 
-## Collector errors
-
-- BA-P0-04 / Europe PMC: TimeoutError: The read operation timed out
