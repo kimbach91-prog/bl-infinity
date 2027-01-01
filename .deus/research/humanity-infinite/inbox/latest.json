@@ -2,14 +2,14 @@
   "schema": "HUYENCO_HUMANITY_INFINITE_EVIDENCE_PACKET/v1",
   "agent_id": "BL-HC-01",
   "project": "HUMANITY-INFINITE/BODY-ASCENSION",
-  "generated_at_utc": "2026-12-31T12:23:06.107652+00:00",
+  "generated_at_utc": "2027-01-01T18:19:26.598811+00:00",
   "query_set": ".deus/research/humanity-infinite/collector/queries.json",
   "sources": [
     "Europe PMC",
     "ClinicalTrials.gov"
   ],
   "record_count": 91,
-  "digest_sha256": "94458d8484cd380ca0b81c2698e43458b72a6fc99d7a32603c26f321ff7dc54a",
+  "digest_sha256": "90c8f336898ad85af78d7c4c8e3f8e516a965eca5bdd4a7a6080be32f8147eb3",
   "errors": [],
   "records": [
     {
@@ -485,19 +485,6 @@
     {
       "track_id": "BA-P0-05",
       "source": "Europe PMC",
-      "source_id": "42667300",
-      "title": "Placebo Analgesia Does Not Generalize From Pain to Interoceptive Abilities: A Preregistered Exploratory Study.",
-      "author": "Hartmann H, Proposito A, Riva F, Lamm C.",
-      "journal": "Psychophysiology",
-      "pub_year": "2026",
-      "doi": "10.1111/psyp.70391",
-      "cited_by_count": 0,
-      "is_open_access": "Y",
-      "url": "https://europepmc.org/article/MED/42667300"
-    },
-    {
-      "track_id": "BA-P0-05",
-      "source": "Europe PMC",
       "source_id": "42922907",
       "title": "Preparing the body for psilocybin therapy: receptive and generative interoception in cancer patients.",
       "author": "Back AL, Price CJ, McGregor BA, Markell A.",
@@ -559,6 +546,19 @@
       "cited_by_count": 0,
       "is_open_access": "Y",
       "url": "https://europepmc.org/article/MED/43156792"
+    },
+    {
+      "track_id": "BA-P0-05",
+      "source": "Europe PMC",
+      "source_id": "43259797",
+      "title": "Altered Sense of Self in Autism Spectrum Disorder: Interpretation Based on Predictive Coding Theory.",
+      "author": "Chung S, Son JW, Jeong SH.",
+      "journal": "J Korean Acad Child Adolesc Psychiatry",
+      "pub_year": "2027",
+      "doi": "10.5765/jkacap.260037",
+      "cited_by_count": 0,
+      "is_open_access": "Y",
+      "url": "https://europepmc.org/article/MED/43259797"
     },
     {
       "track_id": "BA-P0-06",

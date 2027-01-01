@@ -1,8 +1,8 @@
 # Huyền Cơ · Humanity Infinite · Evidence Sweep
 
-- Generated: 2026-12-31T12:23:06.107652+00:00
+- Generated: 2027-01-01T18:19:26.598811+00:00
 - Records: 91
-- Digest: `94458d8484cd380ca0b81c2698e43458b72a6fc99d7a32603c26f321ff7dc54a`
+- Digest: `90c8f336898ad85af78d7c4c8e3f8e516a965eca5bdd4a7a6080be32f8147eb3`
 - Changed since previous packet: `True`
 
 Collector output is source metadata, not a scientific conclusion. Promotion requires synthesis, provenance review, safety review and replication logic.
@@ -55,12 +55,12 @@ Collector output is source metadata, not a scientific conclusion. Promotion requ
 
 - [Europe PMC] The bodily self in fibromyalgia: A systematic review and meta-analysis of body image, body representation, and interoceptive dysfunction. — 42389825
 - [Europe PMC] The body before the dance somatic codification, elemental self-regulation, and contemplative recognition in the Naṭarāja tradition. — 42620348
-- [Europe PMC] Placebo Analgesia Does Not Generalize From Pain to Interoceptive Abilities: A Preregistered Exploratory Study. — 42667300
 - [Europe PMC] Preparing the body for psilocybin therapy: receptive and generative interoception in cancer patients. — 42922907
 - [Europe PMC] Mechanisms of impaired awareness of hypoglycaemia: Lessons from neuroimaging. — 42995407
 - [Europe PMC] Making sense of sensation: a framework of interoceptive attribution and appraisal with clinical applications. — 43007828
 - [Europe PMC] A Practical Guide to Understanding Interoception and Translating Knowledge into Practice. — 43089670
 - [Europe PMC] Mounted equine-assisted services as a bottom-up intervention for trust building and autonomic regulation. — 43156792
+- [Europe PMC] Altered Sense of Self in Autism Spectrum Disorder: Interpretation Based on Predictive Coding Theory. — 43259797
 
 ## BA-P0-06
 
