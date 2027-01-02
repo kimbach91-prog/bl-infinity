@@ -1,9 +1,9 @@
 {
   "provider": "ANTSEED",
-  "cli_version": "0.1.294",
+  "cli_version": "0.1.295",
   "buyer_proxy_live": true,
-  "model_count": 0,
-  "digest": "4016c2b75e41b787bd6f4bd256fd549df2170ab097dc4f807c3221dac265660c",
+  "model_count": 147,
+  "digest": "115c9c73dd05dbd51d99e9ff8923a851f338b7395a512d39f1dc210ed3d2269c",
   "auth_mode": "NO_CENTRAL_ACCOUNT_EPHEMERAL_NODE_IDENTITY",
   "payment_deposit": false,
   "paid_inference": false,
